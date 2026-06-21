@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masajes Premium Bogotá</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Masajes Premium Bogotá</h1>
+    <p>Atención profesional y personalizada para adultos.</p>
+</header>
+
+<section class="hero">
+    <h2>Reserva tu cita</h2>
+    <p>Servicio privado con atención profesional.</p>
+
+    <a class="btn whatsapp"
+       href="https://wa.me/573001234567"
+       target="_blank">
+       WhatsApp
+    </a>
+
+    <a class="btn telegram"
+       href="https://t.me/tu_usuario"
+       target="_blank">
+       Telegram
+    </a>
+</section>
+
+<section>
+    <h2>Servicios</h2>
+    <ul>
+        <li>Masaje relajante</li>
+        <li>Masaje corporal</li>
+        <li>Sesiones personalizadas</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Horario</h2>
+    <p>Lunes a Domingo - 10:00 a.m. a 10:00 p.m.</p>
+</section>
+
+<section>
+    <h2>Contacto</h2>
+    <p>WhatsApp y Telegram disponibles para reservas.</p>
+</section>
+
+<footer>
+    <p>Exclusivo para mayores de 18 años.</p>
+</footer>
+
+</body>
+</html>
